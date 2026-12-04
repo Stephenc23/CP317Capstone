@@ -47,5 +47,4 @@ backend/store.db
 __pycache__/
 *.pyc
 backend/vendor/
-.claude/
 graphify-out/
